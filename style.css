@@ -1,0 +1,393 @@
+/* Seçilen Font & Renk Teması */
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: #913B3B;
+  color: #F1F5F9;
+  margin: 0;
+  padding: 16px;
+}
+
+.container {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: #5D0909;
+  color: #F8FAFC;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 18px;
+  border-radius: 14px;
+  border-left: 4px solid #CA7558;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+  margin-bottom: 16px;
+}
+
+/* --- KAYIT SONRASI BASLIGIN USTUNDE BELIREN GULEN TAVSAN --- */
+@keyframes tavsanPatlaGiris {
+  0% {
+    opacity: 0;
+    transform: translateY(-12px) scale(0.55) rotate(-8deg);
+  }
+  65% {
+    opacity: 1;
+    transform: translateY(2px) scale(1.08) rotate(3deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
+}
+
+@keyframes tavsanNeseliZipla {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-6px) scale(1.12);
+  }
+}
+
+.kayit-tavsan-banner {
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(250, 204, 21, 0.24), rgba(74, 222, 128, 0.24));
+  border: 1px solid rgba(250, 204, 21, 0.75);
+}
+
+.kayit-tavsan-aktif {
+  display: flex !important;
+  animation: tavsanPatlaGiris 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.kayit-tavsan-emoji {
+  font-size: 30px;
+  display: inline-block;
+  animation: tavsanNeseliZipla 0.55s ease-in-out infinite;
+}
+
+.kayit-tavsan-soz {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fef08a;
+}
+
+label {
+  display: block;
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.alan-baslik-satiri,
+.grafik-baslik-satiri {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.alan-baslik-satiri label {
+  margin-top: 0;
+}
+
+.grafik-baslik-satiri h3 {
+  margin: 0;
+}
+
+/* --- GULEN / DUZ BAKAN TAVSAN ROZETLERI --- */
+@keyframes tavsanKucukGul {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-3px) scale(1.06);
+  }
+}
+
+.tavsan-rozet {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
+}
+
+.tavsan-gulen {
+  background-color: rgba(74, 222, 128, 0.22);
+  border: 1px solid rgba(74, 222, 128, 0.75);
+  color: #dcfce7;
+}
+
+.tavsan-gulen .tavsan-yuz {
+  display: inline-block;
+  animation: tavsanKucukGul 1.2s ease-in-out infinite;
+}
+
+.tavsan-duz {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(248, 250, 252, 0.25);
+  color: #e2e8f0;
+}
+
+input,
+select,
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  box-sizing: border-box;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+input,
+select {
+  border: 1px solid rgba(248, 250, 252, 0.25);
+  background-color: #ffffff;
+  color: #1e293b;
+}
+
+.vurgu-buton,
+button {
+  background-color: #CA7558;
+  color: #ffffff;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.2s ease;
+}
+
+button:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.sayfa-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.sayfa-baslik {
+  font-weight: 700;
+}
+
+.yonlendirme-btn {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #CA7558;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  transition: transform 0.15s ease, opacity 0.2s ease;
+}
+
+.yonlendirme-btn:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.hedef-ust {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.kucuk-btn {
+  width: auto;
+  margin: 0;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+#kiloGrafik,
+#kaloriGrafik,
+#acikGrafik,
+#suGrafik,
+#adimGrafik {
+  width: 100%;
+  height: 220px;
+  background-color: rgba(0, 0, 0, 0.18);
+  border-radius: 10px;
+  margin-top: 8px;
+}
+
+.not-metni {
+  font-size: 13px;
+  opacity: 0.85;
+  margin: 8px 0 0;
+}
+
+ul {
+  padding-left: 0;
+  list-style: none;
+  margin: 10px 0 0;
+}
+
+li {
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(248, 250, 252, 0.14);
+}
+
+.kayit-satiri {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.sil-btn {
+  width: auto;
+  margin: 0;
+  padding: 6px 12px;
+  font-size: 13px;
+  background-color: #ef4444;
+}
+
+#hedefDurumu {
+  margin: 8px 0 0;
+  font-weight: 600;
+}
+
+/* --- 7700 KCAL BIRIKINCE ALKIS YAPAN TAVSAN ANIMASYONU --- */
+@keyframes tavsanZipla {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-9px) scale(1.07);
+  }
+}
+
+@keyframes alkisCarp {
+  0%, 100% {
+    transform: scale(0.95) rotate(-8deg);
+  }
+  50% {
+    transform: scale(1.25) rotate(8deg);
+  }
+}
+
+@keyframes kutuGiris {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.donum-kutu {
+  margin-top: 14px;
+  padding: 14px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(74, 222, 128, 0.25), rgba(250, 204, 21, 0.25));
+  border: 1px solid rgba(74, 222, 128, 0.75);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.donum-aktif {
+  animation: kutuGiris 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tavsan-sahne {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.tavsan-figuru {
+  font-size: 34px;
+  display: inline-block;
+  animation: tavsanZipla 0.55s ease-in-out infinite;
+}
+
+.alkis-elleri {
+  font-size: 22px;
+  display: inline-block;
+  animation: alkisCarp 0.35s ease-in-out infinite;
+}
+
+.donum-icerik {
+  flex: 1;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.donum-kapat {
+  margin-top: 8px;
+  background-color: #22c55e;
+  color: #052e16;
+}
+
+@keyframes yumusakGiris {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.yeni-kayit {
+  animation: yumusakGiris 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.acik-ilerleme-wrap {
+  margin-top: 10px;
+}
+
+.acik-ilerleme-ust {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fef08a;
+  margin-bottom: 6px;
+}
+
+.acik-ilerleme-track {
+  width: 100%;
+  height: 14px;
+  background-color: rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid rgba(248, 250, 252, 0.22);
+}
+
+.acik-ilerleme-bar {
+  height: 100%;
+  width: 0%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #4ade80, #facc15);
+  transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}

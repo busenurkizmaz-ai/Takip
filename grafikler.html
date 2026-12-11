@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>TAKİP — Grafikler</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Ust Gezinme Cubugu -->
+    <div class="card sayfa-bar">
+      <a href="index.html" class="yonlendirme-btn">← Giriş Sayfası</a>
+      <span class="sayfa-baslik">Grafikler</span>
+    </div>
+
+    <!-- 7700 kcal Acik Havuzu Ozeti -->
+     <p id="acikOzetMetni" class="not-metni">Henüz kayıt yok.</p>
+      <div class="acik-ilerleme-wrap" aria-label="7700 kcal açık ilerleme çubuğu">
+        <div class="acik-ilerleme-ust">
+          <span id="acikYuzdeMetni">%0 doldu</span>
+          <span id="acikHedefEtiketi">Hedef: 7.700 kcal</span>
+        </div>
+        <div class="acik-ilerleme-track">
+          <div id="acikIlerlemeBar" class="acik-ilerleme-bar" style="width: 0%;"></div>
+        </div>
+      </div>
+    <div class="card">
+      <h3>Kalori Açığı Havuzu (7.700 kcal)</h3>
+      <p id="acikOzetMetni" class="not-metni" style="font-size: 14px; opacity: 1;">Henüz kayıt yok.</p>
+    </div>
+
+    <!-- 1. Grafik: Kilo Azalis Grafigi -->
+    <div class="card">
+      <h3>Kilo Azalış Grafiği</h3>
+      <canvas id="kiloGrafik" width="420" height="220"></canvas>
+      <p id="kiloGrafikNotu" class="not-metni">Grafik için en az 2 kayıt gir.</p>
+    </div>
+
+    <!-- 2. Grafik: Kalori Takip Grafigi + Tavsan -->
+    <div class="card">
+      <div class="grafik-baslik-satiri">
+        <h3>Kalori Takip Grafiği</h3>
+        <div id="grafikKaloriTavsan" class="tavsan-rozet tavsan-duz">
+          <span class="tavsan-yuz">🐇😐</span>
+          <span class="tavsan-not">Daha iyisini yapabilirsin!</span>
+        </div>
+      </div>
+      <canvas id="kaloriGrafik" width="420" height="220"></canvas>
+      <p id="kaloriGrafikNotu" class="not-metni">Grafik için en az 2 kayıt gir.</p>
+    </div>
+
+    <!-- 3. Grafik: Kalori Acigi Sutun Grafigi (1500 kcal bazli) -->
+    <div class="card">
+      <h3>Kalori Açığı Sütun Grafiği (1500 kcal)</h3>
+      <canvas id="acikGrafik" width="420" height="220"></canvas>
+      <p id="acikGrafikNotu" class="not-metni">Grafik için en az 1 kayıt gir.</p>
+    </div>
+
+    <!-- 4. Grafik: Su Tuketimi Grafigi + Tavsan -->
+    <div class="card">
+      <div class="grafik-baslik-satiri">
+        <h3>Su Tüketimi Grafiği</h3>
+        <div id="grafikSuTavsan" class="tavsan-rozet tavsan-duz">
+          <span class="tavsan-yuz">🐇😐</span>
+          <span class="tavsan-not">Daha iyisini yapabilirsin!</span>
+        </div>
+      </div>
+      <canvas id="suGrafik" width="420" height="220"></canvas>
+      <p id="suGrafikNotu" class="not-metni">Grafik için en az 2 kayıt gir.</p>
+    </div>
+
+    <!-- 5. Grafik: Gunluk Adim Grafigi + Tavsan -->
+    <div class="card">
+      <div class="grafik-baslik-satiri">
+        <h3>Günlük Adım Grafiği</h3>
+        <div id="grafikAdimTavsan" class="tavsan-rozet tavsan-duz">
+          <span class="tavsan-yuz">🐇😐</span>
+          <span class="tavsan-not">Daha iyisini yapabilirsin!</span>
+        </div>
+      </div>
+      <canvas id="adimGrafik" width="420" height="220"></canvas>
+      <p id="adimGrafikNotu" class="not-metni">Grafik için en az 2 kayıt gir.</p>
+    </div>
+
+    <!-- Gecmis Kayitlar Karti -->
+    <div class="card">
+      <h3>Geçmiş Kayıtlar</h3>
+      <ul id="kayitListesi"></ul>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

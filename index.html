@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>TAKİP — Veri Girişi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Ust Gezinme Cubugu -->
+    <div class="card sayfa-bar">
+      <span class="sayfa-baslik">Günlük Giriş</span>
+    </div>
+
+    <!-- Hedef Kilo Karti (Tek seferlik ayarlanir) -->
+    <div class="card">
+      <div id="hedefAyarKutusu">
+        <label for="hedefKiloInput">Hedef kilonu bir kere gir (kg)</label>
+        <input type="number" id="hedefKiloInput" step="0.1" placeholder="Örn: 68.0">
+        <button id="hedefKaydetBtn" type="button">Hedefi Kaydet</button>
+      </div>
+
+      <div id="hedefOzetKutusu" style="display: none;">
+        <div class="hedef-ust">
+          <span id="hedefBaslik">Hedef: -- kg</span>
+          <button id="hedefDegistirBtn" type="button" class="kucuk-btn">Değiştir</button>
+        </div>
+        <p id="hedefDurumu"></p>
+      </div>
+    </div>
+
+    <!-- Gunluk Veri Giris Karti -->
+    <div class="card">
+      <!-- Kayit sonrasi basligin hemen uzerinde gulen tavsan -->
+      <div id="kayitTavsanBanner" class="kayit-tavsan-banner" style="display: none;">
+        <span class="kayit-tavsan-emoji" aria-hidden="true">🐰</span>
+        <span class="kayit-tavsan-soz">Olley!</span>
+      </div>
+
+      <h3>Bugünkü Kayıt</h3>
+
+      <label for="kiloInput">Kilo (kg)</label>
+      <input type="number" id="kiloInput" step="0.1" placeholder="Örn: 83.5">
+
+      <!-- Kalori + Yaninda Tavsan Rozeti (< 1500 kcal) -->
+      <div class="alan-baslik-satiri">
+        <label for="kaloriInput">Kalori (kcal — hedef &lt; 1500)</label>
+        <div id="kaloriTavsanRozet" class="tavsan-rozet tavsan-duz">
+          <span class="tavsan-yuz">🐰</span>
+          <span class="tavsan-not">Daha iyisini yapabilirsin!</span>
+        </div>
+      </div>
+      <input type="number" id="kaloriInput" placeholder="Örn: 1350">
+
+      <label for="proteinInput">Protein (g)</label>
+      <input type="number" id="proteinInput" step="0.1" placeholder="Örn: 75">
+
+      <!-- Su + Yaninda Tavsan Rozeti (> 2 L) -->
+      <div class="alan-baslik-satiri">
+        <label for="suInput">Su (litre — hedef &gt; 2 L)</label>
+        <div id="suTavsanRozet" class="tavsan-rozet tavsan-duz">
+          <span class="tavsan-yuz">🐰</span>
+          <span class="tavsan-not">Daha iyisini yapabilirsin!</span>
+        </div>
+      </div>
+      <input type="number" id="suInput" step="0.1" placeholder="Örn: 2.5">
+
+      <!-- Adim + Yaninda Tavsan Rozeti (> 10.000) -->
+      <div class="alan-baslik-satiri">
+        <label for="adimInput">Adım Sayısı (hedef &gt; 10.000)</label>
+        <div id="adimTavsanRozet" class="tavsan-rozet tavsan-duz">
+          <span class="tavsan-yuz">🐰</span>
+          <span class="tavsan-not">Daha iyisini yapabilirsin!</span>
+        </div>
+      </div>
+      <input type="number" id="adimInput" step="100" placeholder="Örn: 11200">
+
+      <label for="sporSecim">Spor Durumu</label>
+      <select id="sporSecim">
+        <option value="Yaptım">Spor: Yaptım</option>
+        <option value="Yapmadım">Spor: Yapmadım</option>
+      </select>
+
+      <button id="kaydetButton" type="button">Günü Kaydet</button>
+      <p id="kayitMesaji" class="not-metni"></p>
+
+      <!-- 7700 kcal acik biriktiginde cikan alkis yapan tavsan kutusu -->
+      <div id="donumAnimasyonKutusu" class="donum-kutu" style="display: none;">
+        <div class="tavsan-sahne">
+          <span class="tavsan-figuru" aria-hidden="true">🐇</span>
+          <span class="alkis-elleri" aria-hidden="true">👏</span>
+        </div>
+        <div class="donum-icerik">
+          <div id="donumAnimasyonMetni">7.700 kcal açık tamamlandı! Havuz sıfırlandı.</div>
+          <button id="donumKapatBtn" type="button" class="kucuk-btn donum-kapat">Harika!</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Alt Gezinme Butonu -->
+    <div class="card" style="text-align: center;">
+      <a href="grafikler.html" class="yonlendirme-btn" style="display: block; padding: 12px 16px; font-size: 16px;">Veri Analizim →</a>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
